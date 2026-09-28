@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1214,50:16232A,100:0B1214&height=200&section=header&text=Karan%20Raj%20Singh&fontSize=48&fontColor=45D6C0&fontAlignY=38&desc=Python%20Full%20Stack%20%2B%20GenAI%20Developer&descAlignY=58&descSize=18&descColor=8FE3D6" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1214,50:16232A,100:0B1214&height=200&section=header&text=Karan%20Raj%20Singh&fontSize=48&fontColor=45D6C0&fontAlignY=38&desc=%20Full%20Stack%20%2B%20GenAI%20Developer&descAlignY=58&descSize=18&descColor=8FE3D6" width="100%"/>
 
 <a href="https://github.com/karan26raj">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2600&pause=900&color=45D6C0&center=true&vCenter=true&width=560&lines=Building+RAG-powered+apps+with+FastAPI+%2B+React;Python+%7C+FastAPI+%7C+PostgreSQL+%7C+MongoDB+%7C+GenAI;Open+to+SDE-1+%2F+Python+Full+Stack+roles+(India)" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2600&pause=900&color=45D6C0&center=true&vCenter=true&width=560&lines=Building+FullStack+apps;Python+%7C+FastAPI+%7C+PostgreSQL+%7C+MongoDB+%7C;Open+to+SDE+%2FFull+Stack+roles" alt="Typing SVG" />
 </a>
 
 </div>
